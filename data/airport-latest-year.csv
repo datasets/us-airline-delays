@@ -1,0 +1,374 @@
+airport_code,airport,city,state,first_month,last_month,flights,late,cancelled,diverted,late_percent,cancelled_percent
+ORD,Chicago O'Hare International,Chicago,IL,2025-11-01,2026-10-01,395840,102624,11910,1911,25.93,3.01
+ATL,Hartsfield-Jackson Atlanta International,Atlanta,GA,2025-11-01,2026-10-01,350540,63304,6724,1115,18.06,1.92
+DEN,Denver International,Denver,CO,2025-11-01,2026-10-01,320684,67454,2782,1405,21.03,0.87
+DFW,Dallas/Fort Worth International,Dallas/Fort Worth,TX,2025-11-01,2026-10-01,315111,66880,8101,1408,21.22,2.57
+CLT,Charlotte Douglas International,Charlotte,NC,2025-11-01,2026-10-01,234090,42311,4926,468,18.07,2.10
+PHX,Phoenix Sky Harbor International,Phoenix,AZ,2025-11-01,2026-10-01,200551,42051,1839,391,20.97,0.92
+LAX,Los Angeles International,Los Angeles,CA,2025-11-01,2026-10-01,194330,40444,2025,212,20.81,1.04
+SEA,Seattle/Tacoma International,Seattle,WA,2025-11-01,2026-10-01,184040,37560,1988,301,20.41,1.08
+LAS,Harry Reid International,Las Vegas,NV,2025-11-01,2026-10-01,172716,39950,1684,275,23.13,0.98
+IAH,George Bush Intercontinental/Houston,Houston,TX,2025-11-01,2026-10-01,170937,29689,1885,394,17.37,1.10
+LGA,LaGuardia,New York,NY,2025-11-01,2026-10-01,165606,42930,8531,1066,25.92,5.15
+MCO,Orlando International,Orlando,FL,2025-11-01,2026-10-01,159872,39108,2913,742,24.46,1.82
+SFO,San Francisco International,San Francisco,CA,2025-11-01,2026-10-01,153896,52965,1703,393,34.42,1.11
+DCA,Ronald Reagan Washington National,Washington,DC,2025-11-01,2026-10-01,147393,40814,5903,753,27.69,4.00
+BOS,Logan International,Boston,MA,2025-11-01,2026-10-01,146003,38493,4608,191,26.36,3.16
+DTW,Detroit Metro Wayne County,Detroit,MI,2025-11-01,2026-10-01,141366,29457,2758,178,20.84,1.95
+EWR,Newark Liberty International,Newark,NJ,2025-11-01,2026-10-01,134314,27820,4950,725,20.71,3.69
+MSP,Minneapolis-St Paul International,Minneapolis,MN,2025-11-01,2026-10-01,130209,24152,1959,154,18.55,1.50
+PHL,Philadelphia International,Philadelphia,PA,2025-11-01,2026-10-01,130106,28501,4018,234,21.91,3.09
+JFK,John F. Kennedy International,New York,NY,2025-11-01,2026-10-01,123960,27559,5353,576,22.23,4.32
+SLC,Salt Lake City International,Salt Lake City,UT,2025-11-01,2026-10-01,118736,18441,916,162,15.53,0.77
+BNA,Nashville International,Nashville,TN,2025-11-01,2026-10-01,114256,27798,1850,168,24.33,1.62
+MIA,Miami International,Miami,FL,2025-11-01,2026-10-01,111537,25237,2063,371,22.63,1.85
+SAN,San Diego International,San Diego,CA,2025-11-01,2026-10-01,110534,33375,1411,334,30.19,1.28
+BWI,Baltimore/Washington International Thurgood Marshall,Baltimore,MD,2025-11-01,2026-10-01,93308,19513,1703,496,20.91,1.83
+FLL,Fort Lauderdale-Hollywood International,Fort Lauderdale,FL,2025-11-01,2026-10-01,92005,25631,2372,260,27.86,2.58
+AUS,Austin - Bergstrom International,Austin,TX,2025-11-01,2026-10-01,91970,22683,997,192,24.66,1.08
+IAD,Washington Dulles International,Washington,DC,2025-11-01,2026-10-01,91239,15964,1538,193,17.50,1.69
+PDX,Portland International,Portland,OR,2025-11-01,2026-10-01,77609,14313,706,53,18.44,0.91
+TPA,Tampa International,Tampa,FL,2025-11-01,2026-10-01,76236,18643,1228,213,24.45,1.61
+MDW,Chicago Midway International,Chicago,IL,2025-11-01,2026-10-01,75344,18668,1175,505,24.78,1.56
+DAL,Dallas Love Field,Dallas,TX,2025-11-01,2026-10-01,70279,16865,1000,308,24.00,1.42
+STL,St Louis Lambert International,St. Louis,MO,2025-11-01,2026-10-01,67755,15348,1011,172,22.65,1.49
+RDU,Raleigh-Durham International,Raleigh/Durham,NC,2025-11-01,2026-10-01,63459,14939,1663,141,23.54,2.62
+HNL,Daniel K Inouye International,Honolulu,HI,2025-11-01,2026-10-01,58392,12219,893,116,20.93,1.53
+SMF,Sacramento International,Sacramento,CA,2025-11-01,2026-10-01,57634,11970,423,61,20.77,0.73
+IND,Indianapolis International,Indianapolis,IN,2025-11-01,2026-10-01,53267,12227,1142,63,22.95,2.14
+MCI,Kansas City International,Kansas City,MO,2025-11-01,2026-10-01,52955,12508,814,118,23.62,1.54
+HOU,William P Hobby,Houston,TX,2025-11-01,2026-10-01,52932,13004,535,81,24.57,1.01
+MSY,Louis Armstrong New Orleans International,New Orleans,LA,2025-11-01,2026-10-01,48185,11359,699,93,23.57,1.45
+CMH,John Glenn Columbus International,Columbus,OH,2025-11-01,2026-10-01,47246,10769,1055,94,22.79,2.23
+PIT,Pittsburgh International,Pittsburgh,PA,2025-11-01,2026-10-01,46397,10921,1079,75,23.54,2.33
+SNA,John Wayne Airport-Orange County,Santa Ana,CA,2025-11-01,2026-10-01,45983,8790,406,126,19.12,0.88
+CLE,Cleveland-Hopkins International,Cleveland,OH,2025-11-01,2026-10-01,45791,10910,1131,84,23.83,2.47
+SJC,Norman Y. Mineta San Jose International,San Jose,CA,2025-11-01,2026-10-01,44466,9223,297,19,20.74,0.67
+CVG,Cincinnati/Northern Kentucky International,Cincinnati,OH,2025-11-01,2026-10-01,44187,10319,1001,58,23.35,2.27
+SAT,San Antonio International,San Antonio,TX,2025-11-01,2026-10-01,40254,9674,455,78,24.03,1.13
+SJU,Luis Munoz Marin International,San Juan,PR,2025-11-01,2026-10-01,35677,9752,726,54,27.33,2.03
+RSW,Southwest Florida International,Fort Myers,FL,2025-11-01,2026-10-01,34770,8264,647,158,23.77,1.86
+OAK,Oakland International,Oakland,CA,2025-11-01,2026-10-01,32159,7040,230,11,21.89,0.72
+JAX,Jacksonville International,Jacksonville,FL,2025-11-01,2026-10-01,31960,7978,612,73,24.96,1.91
+MKE,General Mitchell International,Milwaukee,WI,2025-11-01,2026-10-01,31658,7941,817,101,25.08,2.58
+BUR,Bob Hope,Burbank,CA,2025-11-01,2026-10-01,30039,6121,358,96,20.38,1.19
+BOI,Boise Air Terminal,Boise,ID,2025-11-01,2026-10-01,29124,5533,173,59,19.00,0.59
+CHS,Charleston AFB/International,Charleston,SC,2025-11-01,2026-10-01,27923,6810,670,66,24.39,2.40
+OMA,Eppley Airfield,Omaha,NE,2025-11-01,2026-10-01,26941,6548,379,47,24.30,1.41
+SDF,Louisville Muhammad Ali International,Louisville,KY,2025-11-01,2026-10-01,26843,6027,635,28,22.45,2.37
+RIC,Richmond International,Richmond,VA,2025-11-01,2026-10-01,26808,6376,777,61,23.78,2.90
+ONT,Ontario International,Ontario,CA,2025-11-01,2026-10-01,26579,5889,208,13,22.16,0.78
+BUF,Buffalo Niagara International,Buffalo,NY,2025-11-01,2026-10-01,26334,6926,902,38,26.30,3.43
+MEM,Memphis International,Memphis,TN,2025-11-01,2026-10-01,26149,6531,630,32,24.98,2.41
+OGG,Kahului Airport,Kahului,HI,2025-11-01,2026-10-01,25826,4340,256,72,16.80,0.99
+OKC,Okc Will Rogers International,Oklahoma City,OK,2025-11-01,2026-10-01,25691,5944,437,65,23.14,1.70
+ABQ,Albuquerque International Sunport,Albuquerque,NM,2025-11-01,2026-10-01,25666,5736,193,33,22.35,0.75
+PBI,Palm Beach International,West Palm Beach/Palm Beach,FL,2025-11-01,2026-07-01,25308,6570,726,70,25.96,2.87
+ORF,Norfolk International,Norfolk,VA,2025-11-01,2026-10-01,25013,6269,769,49,25.06,3.07
+BDL,Bradley International,Hartford,CT,2025-11-01,2026-10-01,23440,5621,586,34,23.98,2.50
+TYS,McGhee Tyson,Knoxville,TN,2025-11-01,2026-10-01,23439,6019,462,47,25.68,1.97
+SAV,Savannah/Hilton Head International,Savannah,GA,2025-11-01,2026-10-01,23242,5212,548,45,22.42,2.36
+RNO,Reno/Tahoe International,Reno,NV,2025-11-01,2026-10-01,23020,4860,202,43,21.11,0.88
+ANC,Ted Stevens Anchorage International,Anchorage,AK,2025-11-01,2026-10-01,22965,4775,408,57,20.79,1.78
+GEG,Spokane International,Spokane,WA,2025-11-01,2026-10-01,22125,4393,174,46,19.86,0.79
+GRR,Gerald R. Ford International,Grand Rapids,MI,2025-11-01,2026-10-01,21626,5549,460,61,25.66,2.13
+BHM,Birmingham-Shuttlesworth International,Birmingham,AL,2025-11-01,2026-10-01,20878,4994,452,36,23.92,2.16
+TUS,Tucson International,Tucson,AZ,2025-11-01,2026-10-01,20271,4397,167,35,21.69,0.82
+TUL,Tulsa International,Tulsa,OK,2025-11-01,2026-10-01,20138,4655,349,33,23.12,1.73
+GSP,Greenville-Spartanburg International,Greer,SC,2025-11-01,2026-10-01,19739,4508,582,37,22.84,2.95
+XNA,Northwest Arkansas National,Fayetteville,AR,2025-11-01,2026-10-01,19398,4252,368,38,21.92,1.90
+DSM,Des Moines International,Des Moines,IA,2025-11-01,2026-10-01,18789,4704,456,71,25.04,2.43
+ELP,El Paso International,El Paso,TX,2025-11-01,2026-10-01,18616,4734,158,58,25.43,0.85
+SRQ,Sarasota/Bradenton International,Sarasota/Bradenton,FL,2025-11-01,2026-10-01,17499,3931,288,41,22.46,1.65
+PVD,Rhode Island Tf Green International,Providence,RI,2025-11-01,2026-10-01,17432,4191,534,45,24.04,3.06
+ALB,Albany International,Albany,NY,2025-11-01,2026-10-01,16929,4146,379,24,24.49,2.24
+ROC,Frederick Douglass Grtr Rochester International,Rochester,NY,2025-11-01,2026-10-01,16664,4019,582,43,24.12,3.49
+MSN,Dane County Regional-Truax Field,Madison,WI,2025-11-01,2026-10-01,16477,4167,498,29,25.29,3.02
+KOA,Ellison Onizuka Kona International at Keahole,Kona,HI,2025-11-01,2026-10-01,16181,2785,180,46,17.21,1.11
+LIH,Lihue Airport,Lihue,HI,2025-11-01,2026-10-01,15987,2870,278,45,17.95,1.74
+SYR,Syracuse Hancock International,Syracuse,NY,2025-11-01,2026-10-01,15936,3879,456,28,24.34,2.86
+PSP,Palm Springs International,Palm Springs,CA,2025-11-01,2026-10-01,15837,3275,189,52,20.68,1.19
+GSO,Piedmont Triad International,Greensboro/High Point,NC,2025-11-01,2026-10-01,15758,3374,522,8,21.41,3.31
+LIT,Bill and Hillary Clinton Nat Adams Field,Little Rock,AR,2025-11-01,2026-10-01,15642,3320,295,14,21.22,1.89
+PNS,Pensacola International,Pensacola,FL,2025-11-01,2026-10-01,15097,3624,352,77,24.00,2.33
+LGB,Long Beach Airport,Long Beach,CA,2025-11-01,2026-10-01,14704,2985,64,14,20.30,0.44
+HSV,Huntsville International-Carl T Jones Field,Huntsville,AL,2025-11-01,2026-10-01,14052,3078,325,30,21.90,2.31
+AVL,Asheville Regional,Asheville,NC,2025-11-01,2026-10-01,13677,3176,305,30,23.22,2.23
+COS,City of Colorado Springs Municipal,Colorado Springs,CO,2025-11-01,2026-10-01,13620,3274,147,21,24.04,1.08
+FAT,Fresno Yosemite International,Fresno,CA,2025-11-01,2026-10-01,13537,2905,132,9,21.46,0.98
+PWM,Portland International Jetport,Portland,ME,2025-11-01,2026-10-01,13533,2865,399,19,21.17,2.95
+ICT,Wichita Dwight D Eisenhower National,Wichita,KS,2025-11-01,2026-10-01,13413,3183,209,34,23.73,1.56
+MYR,Myrtle Beach International,Myrtle Beach,SC,2025-11-01,2026-10-01,13214,2940,344,19,22.25,2.60
+BZN,Bozeman Yellowstone International,Bozeman,MT,2025-11-01,2026-10-01,12948,2868,102,65,22.15,0.79
+HPN,Westchester County,White Plains,NY,2025-11-01,2026-10-01,12348,3154,439,164,25.54,3.56
+CAE,Columbia Metropolitan,Columbia,SC,2025-11-01,2026-10-01,12193,2629,344,17,21.56,2.82
+MDT,Harrisburg International,Harrisburg,PA,2025-11-01,2026-10-01,11791,2799,249,19,23.74,2.11
+SGF,Springfield-Branson National,Springfield,MO,2025-11-01,2026-10-01,11679,2386,234,35,20.43,2.00
+CHA,Lovell Field,Chattanooga,TN,2025-11-01,2026-10-01,11502,2787,304,29,24.23,2.64
+LEX,Blue Grass,Lexington,KY,2025-11-01,2026-10-01,11458,2853,304,37,24.90,2.65
+ILM,Wilmington International,Wilmington,NC,2025-11-01,2026-10-01,11447,2472,399,14,21.60,3.49
+VPS,Eglin AFB Destin Fort Walton Beach,Valparaiso,FL,2025-11-01,2026-10-01,11328,2643,259,35,23.33,2.29
+ECP,Northwest Florida Beaches International,Panama City,FL,2025-11-01,2026-10-01,11287,2661,203,38,23.58,1.80
+EUG,Mahlon Sweet Field,Eugene,OR,2025-11-01,2026-10-01,10939,2067,61,6,18.90,0.56
+MAF,Midland International Air and Space Port,Midland/Odessa,TX,2025-11-01,2026-10-01,10461,2009,140,20,19.20,1.34
+DAY,James M Cox/Dayton International,Dayton,OH,2025-11-01,2026-10-01,10275,2770,287,19,26.96,2.79
+SFB,Orlando Sanford International,Sanford,FL,2025-11-01,2026-10-01,10222,3541,78,25,34.64,0.76
+CID,The Eastern Iowa,Cedar Rapids/Iowa City,IA,2025-11-01,2026-10-01,9917,2612,235,29,26.34,2.37
+BTV,Patrick Leahy Burlington International,Burlington,VT,2025-11-01,2026-10-01,9783,2457,374,31,25.11,3.82
+SBA,Santa Barbara Municipal,Santa Barbara,CA,2025-11-01,2026-10-01,9642,1808,104,24,18.75,1.08
+FSD,Joe Foss Field,Sioux Falls,SD,2025-11-01,2026-10-01,9386,2327,164,18,24.79,1.75
+RDM,Roberts Field,Bend/Redmond,OR,2025-11-01,2026-10-01,9350,1677,104,34,17.94,1.11
+ATW,Appleton International,Appleton,WI,2025-11-01,2026-10-01,9216,2310,238,53,25.07,2.58
+PIE,St Pete Clearwater International,St. Petersburg,FL,2025-11-01,2026-10-01,8998,2624,66,51,29.16,0.73
+JAN,Jackson Medgar Wiley Evers International,Jackson/Vicksburg,MS,2025-11-01,2026-10-01,8785,1818,171,21,20.69,1.95
+EYW,Key West International,Key West,FL,2025-11-01,2026-10-01,8598,1638,151,57,19.05,1.76
+SBN,South Bend International,South Bend,IN,2025-11-01,2026-10-01,8565,2391,215,33,27.92,2.51
+ROA,Roanoke Blacksburg Regional,Roanoke,VA,2025-11-01,2026-10-01,8402,1991,223,40,23.70,2.65
+ASE,Aspen Pitkin County Sardy Field,Aspen,CO,2025-11-01,2026-10-01,8328,2168,314,293,26.03,3.77
+FWA,Fort Wayne International,Fort Wayne,IN,2025-11-01,2026-10-01,8102,2100,203,20,25.92,2.51
+FAR,Hector International,Fargo,ND,2025-11-01,2026-10-01,8084,1851,148,15,22.90,1.83
+MFR,Rogue Valley International - Medford,Medford,OR,2025-11-01,2026-10-01,8021,1373,87,41,17.12,1.08
+MHT,Manchester Boston Regional,Manchester,NH,2025-11-01,2026-10-01,7983,1758,215,11,22.02,2.69
+LBB,Lubbock Preston Smith International,Lubbock,TX,2025-11-01,2026-10-01,7852,1698,132,17,21.63,1.68
+PGD,Punta Gorda Airport,Punta Gorda,FL,2025-11-01,2026-10-01,7448,1782,61,26,23.93,0.82
+STS,Charles M. Schulz - Sonoma County,Santa Rosa,CA,2025-11-01,2026-10-01,7334,1328,134,58,18.11,1.83
+PSC,Tri Cities,Pasco/Kennewick/Richland,WA,2025-11-01,2026-10-01,7329,1256,44,14,17.14,0.60
+CHO,Charlottesville Albemarle,Charlottesville,VA,2025-11-01,2026-10-01,7298,1568,200,35,21.49,2.74
+BTR,Baton Rouge Metropolitan/Ryan Field,Baton Rouge,LA,2025-11-01,2026-10-01,7139,1441,162,20,20.18,2.27
+TVC,Cherry Capital,Traverse City,MI,2025-11-01,2026-10-01,6906,1878,226,21,27.19,3.27
+SHV,Shreveport Regional,Shreveport,LA,2025-11-01,2026-10-01,6893,1589,166,8,23.05,2.41
+JAC,Jackson Hole,Jackson,WY,2025-11-01,2026-10-01,6833,1516,86,60,22.19,1.26
+ITO,Hilo International,Hilo,HI,2025-11-01,2026-10-01,6667,1275,133,6,19.12,1.99
+TLH,Tallahassee International,Tallahassee,FL,2025-11-01,2026-10-01,6664,1294,154,35,19.42,2.31
+RAP,Rapid City Regional,Rapid City,SD,2025-11-01,2026-10-01,6463,1433,74,22,22.17,1.14
+MLI,Quad Cities International,Moline,IL,2025-11-01,2026-10-01,6387,1573,201,26,24.63,3.15
+MFE,McAllen International,Mission/McAllen/Edinburg,TX,2025-11-01,2026-10-01,6366,1398,88,12,21.96,1.38
+AZA,Mesa Gateway,Phoenix,AZ,2025-11-01,2026-10-01,6349,1542,22,14,24.29,0.35
+GRB,Green Bay Austin Straubel International,Green Bay,WI,2025-11-01,2026-10-01,6285,1673,199,14,26.62,3.17
+BGR,Bangor International,Bangor,ME,2025-11-01,2026-10-01,6276,1459,280,15,23.25,4.46
+DJT,Donald J Trump International,West Palm Beach/Palm Beach,FL,2026-08-01,2026-10-01,6276,1449,89,39,23.09,1.42
+CRP,Corpus Christi International,Corpus Christi,TX,2025-11-01,2026-10-01,6147,1117,98,9,18.17,1.59
+SBP,San Luis Obispo County Regional,San Luis Obispo,CA,2025-11-01,2026-10-01,6061,1183,75,29,19.52,1.24
+PIA,General Downing - Peoria International,Peoria,IL,2025-11-01,2026-10-01,6052,1524,192,14,25.18,3.17
+MSO,Missoula Montana,Missoula,MT,2025-11-01,2026-10-01,5998,1068,34,26,17.81,0.57
+AMA,Rick Husband Amarillo International,Amarillo,TX,2025-11-01,2026-10-01,5866,1177,81,7,20.06,1.38
+BIL,Billings Logan International,Billings,MT,2025-11-01,2026-10-01,5749,936,41,20,16.28,0.71
+MOB,Mobile Regional,Mobile,AL,2025-11-01,2026-10-01,5730,1073,116,29,18.73,2.02
+AGS,Augusta Regional at Bush Field,Augusta,GA,2025-11-01,2026-10-01,5648,1287,148,7,22.79,2.62
+FCA,Glacier Park International,Kalispell,MT,2025-11-01,2026-10-01,5557,1044,44,19,18.79,0.79
+STT,Cyril E King,Charlotte Amalie,VI,2025-11-01,2026-10-01,5446,1200,64,20,22.03,1.18
+LFT,Lafayette Regional Paul Fournet Field,Lafayette,LA,2025-11-01,2026-10-01,5359,1162,101,13,21.68,1.88
+MRY,Monterey Regional,Monterey,CA,2025-11-01,2026-10-01,5300,1046,53,24,19.74,1.00
+ABE,Lehigh Valley International,Allentown/Bethlehem/Easton,PA,2025-11-01,2026-10-01,5298,1365,129,11,25.76,2.43
+HRL,Valley International,Harlingen/San Benito,TX,2025-11-01,2026-10-01,5256,1097,58,3,20.87,1.10
+IDA,Idaho Falls Regional,Idaho Falls,ID,2025-11-01,2026-10-01,5177,914,24,12,17.66,0.46
+CAK,Akron-Canton Regional,Akron,OH,2025-11-01,2026-10-01,5108,1563,162,13,30.60,3.17
+ISP,Long Island MacArthur,Islip,NY,2025-11-01,2026-10-01,5015,1282,99,12,25.56,1.97
+FAI,Fairbanks International,Fairbanks,AK,2025-11-01,2026-10-01,4992,899,89,13,18.01,1.78
+GJT,Grand Junction Regional,Grand Junction,CO,2025-11-01,2026-10-01,4957,881,48,9,17.77,0.97
+TRI,Tri Cities,Bristol/Johnson City/Kingsport,TN,2025-11-01,2026-10-01,4821,937,116,12,19.44,2.41
+SGU,St George Regional,St. George,UT,2025-11-01,2026-10-01,4730,808,13,17,17.08,0.27
+DRO,Durango La Plata County,Durango,CO,2025-11-01,2026-10-01,4719,957,53,11,20.28,1.12
+JNU,Juneau International,Juneau,AK,2025-11-01,2026-10-01,4665,709,81,36,15.20,1.74
+SAF,Santa Fe Regional,Santa Fe,NM,2025-11-01,2026-10-01,4604,1019,66,11,22.13,1.43
+GPT,Gulfport-Biloxi International,Gulfport/Biloxi,MS,2025-11-01,2026-10-01,4561,849,103,11,18.61,2.26
+BIS,Bismarck Municipal,Bismarck/Mandan,ND,2025-11-01,2026-10-01,4535,879,36,10,19.38,0.79
+GNV,Gainesville Regional,Gainesville,FL,2025-11-01,2026-10-01,4426,747,73,12,16.88,1.65
+MGM,Montgomery Regional,Montgomery,AL,2025-11-01,2026-10-01,4259,1003,114,13,23.55,2.68
+EVV,Evansville Regional,Evansville,IN,2025-11-01,2026-10-01,4084,817,101,12,20.00,2.47
+COU,Columbia Regional,Columbia,MO,2025-11-01,2026-10-01,4034,938,116,18,23.25,2.88
+SCE,State College Regional,State College,PA,2025-11-01,2026-10-01,3960,899,113,18,22.70,2.85
+EGE,Eagle County Regional,Eagle,CO,2025-11-01,2026-10-01,3958,1156,61,17,29.21,1.54
+CRW,West Virginia International Yeager,Charleston/Dunbar,WV,2025-11-01,2026-10-01,3751,1118,150,24,29.81,4.00
+LNK,Lincoln Airport,Lincoln,NE,2025-11-01,2026-10-01,3612,1060,77,39,29.35,2.13
+FAY,Fayetteville Regional/Grannis Field,Fayetteville,NC,2025-11-01,2026-10-01,3464,715,83,8,20.64,2.40
+PAE,Seattle Paine Field International,Everett,WA,2025-11-01,2026-10-01,3427,741,68,45,21.62,1.98
+DAB,Daytona Beach International,Daytona Beach,FL,2025-11-01,2026-10-01,3402,620,87,10,18.22,2.56
+FNT,Bishop International,Flint,MI,2025-11-01,2026-10-01,3326,1079,83,9,32.44,2.50
+AVP,Wilkes Barre Scranton International,Scranton/Wilkes-Barre,PA,2025-11-01,2026-10-01,3312,778,90,12,23.49,2.72
+SUN,Friedman Memorial,Sun Valley/Hailey/Ketchum,ID,2025-11-01,2026-10-01,3292,494,28,42,15.01,0.85
+OAJ,Albert J Ellis,Jacksonville/Camp Lejeune,NC,2025-11-01,2026-10-01,3135,674,75,10,21.50,2.39
+BFL,Meadows Field,Bakersfield,CA,2025-11-01,2026-10-01,3070,742,36,13,24.17,1.17
+MLB,Melbourne Orlando International,Melbourne,FL,2025-11-01,2026-10-01,2835,517,56,6,18.24,1.98
+BMI,Central Il Regional Airport at Bloomington,Bloomington/Normal,IL,2025-11-01,2026-10-01,2829,585,58,10,20.68,2.05
+BRO,Brownsville South Padre Island International,Brownsville,TX,2025-11-01,2026-10-01,2821,399,43,6,14.14,1.52
+MTJ,Montrose Regional,Montrose/Delta,CO,2025-11-01,2026-10-01,2767,647,24,6,23.38,0.87
+LRD,Laredo International,Laredo,TX,2025-11-01,2026-10-01,2732,388,61,2,14.20,2.23
+PVU,Provo Municipal,Provo,UT,2025-11-01,2026-10-01,2712,616,20,10,22.71,0.74
+MOT,Minot International,Minot,ND,2025-11-01,2026-10-01,2686,602,41,15,22.41,1.53
+CPR,Casper/Natrona County International,Casper,WY,2025-11-01,2026-10-01,2677,604,25,9,22.56,0.93
+DLH,Duluth International,Duluth,MN,2025-11-01,2026-10-01,2670,669,95,12,25.06,3.56
+ABI,Abilene Regional,Abilene,TX,2025-11-01,2026-10-01,2582,439,33,4,17.00,1.28
+HDN,Yampa Valley,Hayden,CO,2025-11-01,2026-10-01,2508,775,23,16,30.90,0.92
+HHH,Hilton Head Airport,Hilton Head,SC,2025-11-01,2026-10-01,2447,387,30,25,15.82,1.23
+LYH,Lynchburg Regional/Preston Glenn Field,Lynchburg,VA,2025-11-01,2026-10-01,2441,455,45,5,18.64,1.84
+AEX,Alexandria International,Alexandria,LA,2025-11-01,2026-10-01,2425,435,47,9,17.94,1.94
+KTN,Ketchikan International,Ketchikan,AK,2025-11-01,2026-10-01,2383,408,31,35,17.12,1.30
+GTF,Great Falls International,Great Falls,MT,2025-11-01,2026-10-01,2358,344,15,2,14.59,0.64
+BQN,Rafael Hernandez,Aguadilla,PR,2025-11-01,2026-10-01,2319,641,51,15,27.64,2.20
+ACV,California Redwood Coast Humboldt County,Arcata/Eureka,CA,2025-11-01,2026-10-01,2310,536,47,39,23.20,2.03
+MLU,Monroe Regional,Monroe,LA,2025-11-01,2026-10-01,2249,428,56,10,19.03,2.49
+MBS,MBS International,Saginaw/Bay City/Midland,MI,2025-11-01,2026-10-01,2199,639,53,5,29.06,2.41
+BLI,Bellingham International,Bellingham,WA,2025-11-01,2026-10-01,2196,332,38,3,15.12,1.73
+XWA,Williston Basin International,Williston,ND,2025-11-01,2026-10-01,2173,505,36,17,23.24,1.66
+RST,Rochester International,Rochester,MN,2025-11-01,2026-10-01,2150,570,72,3,26.51,3.35
+RDD,Redding Regional,Redding,CA,2025-11-01,2026-10-01,2079,446,23,12,21.45,1.11
+LAN,Capital Region International,Lansing,MI,2025-11-01,2026-10-01,2059,562,47,1,27.29,2.28
+ACK,Nantucket Memorial,Nantucket,MA,2026-05-01,2026-10-01,2055,401,106,11,19.51,5.16
+AZO,Kalamazoo/Battle Creek International,Kalamazoo,MI,2025-11-01,2026-10-01,1992,512,81,9,25.70,4.07
+GRK,Robert Gray AAF,Killeen,TX,2025-11-01,2026-10-01,1958,368,78,3,18.79,3.98
+LCH,Lake Charles Regional,Lake Charles,LA,2025-11-01,2026-10-01,1937,294,34,7,15.18,1.76
+EWN,Coastal Carolina Regional,New Bern/Morehead/Beaufort,NC,2025-11-01,2026-10-01,1925,360,49,11,18.70,2.55
+CLD,McClellan-Palomar,Carlsbad,CA,2025-11-01,2026-10-01,1854,450,15,15,24.27,0.81
+HLN,Helena Regional,Helena,MT,2025-11-01,2026-10-01,1817,250,10,7,13.76,0.55
+CMI,University of Illinois/Willard,Champaign/Urbana,IL,2025-11-01,2026-10-01,1799,384,56,7,21.35,3.11
+CWA,Central Wisconsin,Mosinee,WI,2025-11-01,2026-10-01,1751,391,56,6,22.33,3.20
+SBY,Salisbury-Ocean City/Wicomico Regional,Salisbury,MD,2025-11-01,2026-10-01,1699,361,29,32,21.25,1.71
+YUM,Yuma MCAS/Yuma International,Yuma,AZ,2025-11-01,2026-10-01,1697,311,22,0,18.33,1.30
+MHK,Manhattan Regional,Manhattan/Ft. Riley,KS,2025-11-01,2026-10-01,1692,336,47,6,19.86,2.78
+FLG,Flagstaff Pulliam,Flagstaff,AZ,2025-11-01,2026-10-01,1641,358,53,10,21.82,3.23
+ITH,Ithaca Tompkins International,Ithaca/Cortland,NY,2025-11-01,2026-10-01,1613,355,84,17,22.01,5.21
+ACY,Atlantic City International,Atlantic City,NJ,2025-11-01,2026-10-01,1560,514,101,6,32.95,6.47
+ORH,Worcester Regional,Worcester,MA,2025-11-01,2026-10-01,1465,292,46,5,19.93,3.14
+HTS,Tri-State/Milton J. Ferguson Field,Ashland,WV,2025-11-01,2026-10-01,1451,327,25,10,22.54,1.72
+GUC,Gunnison-Crested Butte Regional,Gunnison,CO,2025-11-01,2026-10-01,1440,265,25,12,18.40,1.74
+PHF,Newport News/Williamsburg International,Newport News/Williamsburg,VA,2025-11-01,2026-10-01,1432,231,32,7,16.13,2.23
+ROW,Roswell Air Center,Roswell,NM,2025-11-01,2026-10-01,1403,282,21,3,20.10,1.50
+BLV,Scott AFB MidAmerica St Louis,Belleville,IL,2025-11-01,2026-10-01,1401,352,13,1,25.12,0.93
+MQT,Marquette Sawyer Regional,Marquette,MI,2025-11-01,2026-10-01,1377,341,80,16,24.76,5.81
+GFK,Grand Forks International,Grand Forks,ND,2025-11-01,2026-10-01,1369,203,25,10,14.83,1.83
+STX,Henry E. Rohlsen,Christiansted,VI,2025-11-01,2026-10-01,1344,360,13,1,26.79,0.97
+ELM,Elmira/Corning Regional,Elmira/Corning,NY,2025-11-01,2026-10-01,1331,297,17,1,22.31,1.28
+SIT,Sitka Rocky Gutierrez,Sitka,AK,2025-11-01,2026-10-01,1321,265,29,9,20.06,2.20
+PUW,Pullman Moscow Regional,Pullman,WA,2025-11-01,2026-10-01,1253,187,17,0,14.92,1.36
+LSE,La Crosse Regional,La Crosse,WI,2025-11-01,2026-10-01,1198,261,51,3,21.79,4.26
+ERI,Erie International/Tom Ridge Field,Erie,PA,2025-11-01,2026-10-01,1182,224,25,12,18.95,2.12
+FSM,Fort Smith Regional,Fort Smith,AR,2025-11-01,2026-10-01,1180,174,30,3,14.75,2.54
+LCK,Rickenbacker International,Columbus,OH,2025-11-01,2026-10-01,1129,250,7,4,22.14,0.62
+CLL,Easterwood Field,College Station/Bryan,TX,2025-11-01,2026-10-01,1126,156,34,2,13.85,3.02
+GTR,Golden Triangle Regional,Columbus,MS,2025-11-01,2026-10-01,1095,238,21,1,21.74,1.92
+SJT,San Angelo Regional/Mathis Field,San Angelo,TX,2025-11-01,2026-10-01,1089,204,38,6,18.73,3.49
+ACT,Waco Regional,Waco,TX,2025-11-01,2026-10-01,1075,183,41,0,17.02,3.81
+BQK,Brunswick Golden Isles,Brunswick,GA,2025-11-01,2026-10-01,1073,232,16,4,21.62,1.49
+LAW,Lawton-Fort Sill Regional,Lawton/Fort Sill,OK,2025-11-01,2026-10-01,1073,258,54,5,24.04,5.03
+PGV,Pitt Greenville,Greenville,NC,2025-11-01,2026-10-01,1072,186,24,7,17.35,2.24
+TYR,Tyler Pounds Regional,Tyler,TX,2025-11-01,2026-10-01,1069,216,45,1,20.21,4.21
+TTN,Trenton Mercer,Trenton,NJ,2025-11-01,2026-10-01,1056,250,28,7,23.67,2.65
+ABY,Southwest Georgia Regional,Albany,GA,2025-11-01,2026-10-01,1054,232,19,3,22.01,1.80
+VLD,Valdosta Regional,Valdosta,GA,2025-11-01,2026-10-01,1046,229,19,3,21.89,1.82
+DHN,Dothan Regional,Dothan,AL,2025-11-01,2026-10-01,1045,244,28,0,23.35,2.68
+MVY,Martha's Vineyard Airport,Martha's Vineyard,MA,2026-05-01,2026-10-01,1032,193,42,3,18.70,4.07
+PRC,Prescott Regional Ernest A Love Field,Prescott,AZ,2025-11-01,2026-10-01,1031,187,8,8,18.14,0.78
+SLN,Salina Regional,Salina,KS,2025-11-01,2026-10-01,1027,334,16,9,32.52,1.56
+RFD,Chicago/Rockford International,Rockford,IL,2025-11-01,2026-10-01,1001,171,3,3,17.08,0.30
+CSG,Columbus Airport,Columbus,GA,2025-11-01,2026-10-01,972,226,12,1,23.25,1.23
+COD,Yellowstone Regional,Cody,WY,2025-11-01,2026-10-01,957,198,6,17,20.69,0.63
+GRI,Central Nebraska Regional,Grand Island,NE,2025-11-01,2026-10-01,943,212,15,7,22.48,1.59
+SUX,Sioux Gateway Brig Gen Bud Day Field,Sioux City,IA,2025-11-01,2026-10-01,905,244,22,6,26.96,2.43
+BET,Bethel Airport,Bethel,AK,2025-11-01,2026-10-01,878,126,30,2,14.35,3.42
+ADQ,Kodiak Airport,Kodiak,AK,2025-11-01,2026-10-01,865,110,36,1,12.72,4.16
+TWF,Joslin Field - Magic Valley Regional,Twin Falls,ID,2025-11-01,2026-10-01,864,78,4,1,9.03,0.46
+GUF,Gulf Shores International Jack Edwards Field,Gulf Shores,AL,2025-11-01,2026-10-01,859,207,19,7,24.10,2.21
+PLN,Pellston Regional Emmet County,Pellston,MI,2025-11-01,2026-10-01,857,212,102,5,24.74,11.90
+SPI,Abraham Lincoln Capital,Springfield,IL,2025-11-01,2026-10-01,828,198,24,4,23.91,2.90
+RHI,Rhinelander/Oneida County,Rhinelander,WI,2025-11-01,2026-10-01,824,120,19,4,14.56,2.31
+VRB,Vero Beach Regional,Vero Beach,FL,2025-12-01,2026-10-01,821,143,27,1,17.42,3.29
+EAR,Kearney Regional,Kearney,NE,2025-11-01,2026-10-01,811,196,6,2,24.17,0.74
+CIU,Chippewa County International,Sault Ste. Marie,MI,2025-11-01,2026-10-01,786,192,41,13,24.43,5.22
+GCC,Northeast Wyoming Regional,Gillette,WY,2025-11-01,2026-10-01,785,182,8,1,23.18,1.02
+FLO,Florence Regional,Florence,SC,2025-11-01,2026-10-01,778,116,17,2,14.91,2.19
+CMX,Houghton County Memorial,Hancock/Houghton,MI,2025-11-01,2026-10-01,773,249,57,10,32.21,7.37
+SHR,Sheridan County,Sheridan,WY,2025-11-01,2026-10-01,766,158,7,2,20.63,0.91
+EAT,Pangborn Memorial,Wenatchee,WA,2025-11-01,2026-10-01,755,123,13,0,16.29,1.72
+ATY,Watertown Regional,Watertown,SD,2025-11-01,2026-10-01,750,105,10,2,14.00,1.33
+ABR,Aberdeen Regional,Aberdeen,SD,2025-11-01,2026-10-01,749,100,11,2,13.35,1.47
+CYS,Cheyenne Regional/Jerry Olson Field,Cheyenne,WY,2025-11-01,2026-10-01,730,160,8,3,21.92,1.10
+GUM,Guam International,Guam,TT,2025-11-01,2026-10-01,730,130,23,0,17.81,3.15
+LWS,Lewiston Nez Perce County,Lewiston,ID,2025-11-01,2026-10-01,730,69,1,1,9.45,0.14
+HOB,Lea County Regional,Hobbs,NM,2025-11-01,2026-10-01,729,171,10,7,23.46,1.37
+SPS,Sheppard AFB/Wichita Falls Municipal,Wichita Falls,TX,2025-11-01,2026-10-01,729,97,19,2,13.31,2.61
+SWO,Stillwater Regional,Stillwater,OK,2025-11-01,2026-10-01,729,153,30,5,20.99,4.12
+ALW,Walla Walla Regional,Walla Walla,WA,2025-11-01,2026-10-01,728,91,15,2,12.50,2.06
+BJI,Bemidji Regional,Bemidji,MN,2025-11-01,2026-10-01,728,108,9,4,14.84,1.24
+IMT,Ford,Iron Mountain/Kingsfd,MI,2025-11-01,2026-10-01,728,178,24,5,24.45,3.30
+RIW,Central Wyoming Regional,Riverton/Lander,WY,2025-11-01,2026-10-01,728,138,6,4,18.96,0.82
+RKS,Southwest Wyoming Regional,Rock Springs,WY,2025-11-01,2026-10-01,728,166,3,4,22.80,0.41
+YKM,Yakima Air Terminal/McAllister Field,Yakima,WA,2025-11-01,2026-10-01,728,99,14,0,13.60,1.92
+BTM,Bert Mooney,Butte,MT,2025-11-01,2026-10-01,726,132,6,5,18.18,0.83
+GCK,Garden City Regional,Garden City,KS,2025-11-01,2026-10-01,726,160,18,2,22.04,2.48
+BPT,Jack Brooks Regional,Beaumont/Port Arthur,TX,2025-11-01,2026-10-01,724,141,23,2,19.48,3.18
+PSE,Mercedita,Ponce,PR,2025-11-01,2026-10-01,724,129,13,1,17.82,1.80
+PSG,Petersburg James A Johnson,Petersburg,AK,2025-11-01,2026-10-01,724,105,14,15,14.50,1.93
+WRG,Wrangell Airport,Wrangell,AK,2025-11-01,2026-10-01,724,110,19,9,15.19,2.62
+CDV,Merle K Mudhole Smith,Cordova,AK,2025-11-01,2026-10-01,723,103,17,10,14.25,2.35
+TXK,Texarkana Regional-Webb Field,Texarkana,AR,2025-11-01,2026-10-01,723,121,21,0,16.74,2.90
+YAK,Yakutat Airport,Yakutat,AK,2025-11-01,2026-10-01,723,86,10,21,11.89,1.38
+OME,Nome Airport,Nome,AK,2025-11-01,2026-10-01,720,102,35,1,14.17,4.86
+OTZ,Ralph Wien Memorial,Kotzebue,AK,2025-11-01,2026-10-01,717,101,42,1,14.09,5.86
+GGG,East Texas Regional,Longview,TX,2025-11-01,2026-10-01,710,115,21,1,16.20,2.96
+ART,Watertown International,Watertown,NY,2025-11-01,2026-10-01,698,131,27,76,18.77,3.87
+USA,Concord Padgett Regional,Concord,NC,2025-11-01,2026-10-01,693,254,6,4,36.65,0.87
+DIK,Dickinson - Theodore Roosevelt Regional,Dickinson,ND,2025-11-01,2026-10-01,668,165,12,7,24.70,1.80
+INL,Falls International Einarson Field,International Falls,MN,2025-11-01,2026-10-01,666,104,12,1,15.62,1.80
+FOD,Fort Dodge Regional,Fort Dodge,IA,2025-11-01,2026-10-01,665,177,26,8,26.62,3.91
+JLN,Joplin Regional,Joplin,MO,2025-11-01,2026-10-01,665,184,13,8,27.67,1.95
+JST,John Murtha Johnstown-Cambria County,Johnstown,PA,2025-11-01,2026-10-01,665,198,33,17,29.77,4.96
+MGW,Morgantown Municipal Walter L Bill Hart Field,Morgantown,WV,2025-11-01,2026-10-01,665,193,43,16,29.02,6.47
+PIR,Pierre Regional,Pierre,SD,2025-11-01,2026-10-01,654,121,12,2,18.50,1.83
+VCT,Victoria Regional,Victoria,TX,2025-11-01,2026-10-01,643,154,11,5,23.95,1.71
+BRD,Brainerd Lakes Regional,Brainerd,MN,2025-11-01,2026-10-01,632,77,10,0,12.18,1.58
+APN,Alpena County Regional,Alpena,MI,2025-11-01,2026-10-01,631,123,28,4,19.49,4.44
+HIB,Range Regional,Hibbing,MN,2025-11-01,2026-10-01,631,89,10,2,14.10,1.58
+CDC,Cedar City Regional,Cedar City,UT,2025-11-01,2026-10-01,629,34,3,1,5.41,0.48
+ESC,Delta County,Escanaba,MI,2025-11-01,2026-10-01,629,100,40,6,15.90,6.36
+LAR,Laramie Regional,Laramie,WY,2025-11-01,2026-10-01,627,159,12,5,25.36,1.91
+LBF,North Platte Regional Airport Lee Bird Field,North Platte,NE,2025-11-01,2026-10-01,627,183,6,7,29.19,0.96
+MCW,Mason City Municipal,Mason City,IA,2025-11-01,2026-10-01,627,162,40,7,25.84,6.38
+BFF,Scottsbluff W Neb Regional Wm B Heilig Field,Scottsbluff,NE,2025-11-01,2026-10-01,626,126,8,1,20.13,1.28
+DDC,Dodge City Regional,Dodge City,KS,2025-11-01,2026-10-01,626,123,7,13,19.65,1.12
+DEC,Decatur Airport,Decatur,IL,2025-11-01,2026-10-01,626,199,28,2,31.79,4.47
+LBL,Liberal Mid-America Regional,Liberal,KS,2025-11-01,2026-10-01,626,105,10,4,16.77,1.60
+MEI,Key Field,Meridian,MS,2025-11-01,2026-10-01,626,172,7,4,27.48,1.12
+PIB,Hattiesburg-Laurel Regional,Hattiesburg/Laurel,MS,2025-11-01,2026-10-01,626,170,6,2,27.16,0.96
+EAU,Chippewa Valley Regional,Eau Claire,WI,2025-11-01,2026-10-01,625,194,32,4,31.04,5.12
+ALO,Waterloo Regional,Waterloo,IA,2025-11-01,2026-10-01,619,170,31,3,27.46,5.01
+DVL,Devils Lake Regional,Devils Lake,ND,2025-11-01,2026-10-01,618,91,13,9,14.72,2.10
+JMS,Jamestown Regional,Jamestown,ND,2025-11-01,2026-10-01,602,93,8,7,15.45,1.33
+SWF,New York Stewart International,Newburgh/Poughkeepsie,NY,2025-11-01,2026-10-01,595,135,8,1,22.69,1.34
+CKB,North Central West Virginia,Clarksburg/Fairmont,WV,2025-11-01,2026-10-01,590,196,9,3,33.22,1.53
+HYS,Hays Regional,Hays,KS,2025-11-01,2026-10-01,588,121,13,3,20.58,2.21
+EKO,Elko Regional,Elko,NV,2025-11-01,2026-10-01,579,48,4,1,8.29,0.69
+LAF,Purdue University,Lafayette,IN,2025-11-01,2026-10-01,572,176,23,3,30.77,4.02
+SHD,Shenandoah Valley Regional,Staunton,VA,2026-02-01,2026-10-01,528,175,11,1,33.14,2.08
+PIH,Pocatello Regional,Pocatello,ID,2025-11-01,2026-10-01,514,42,1,1,8.17,0.19
+SCC,Deadhorse Airport,Deadhorse,AK,2025-11-01,2026-10-01,513,56,10,7,10.92,1.95
+SCK,Stockton Metro,Stockton,CA,2025-11-01,2026-10-01,504,97,1,4,19.25,0.20
+PAH,Barkley Regional,Paducah,KY,2026-02-01,2026-10-01,487,135,1,1,27.72,0.21
+LWB,Greenbrier Valley,Lewisburg,WV,2026-02-01,2026-10-01,480,141,15,1,29.38,3.12
+SMX,Santa Maria Public/Capt. G. Allan Hancock Field,Santa Maria,CA,2025-11-01,2026-10-01,477,76,5,3,15.93,1.05
+OTH,Southwest Oregon Regional,North Bend/Coos Bay,OR,2025-11-01,2026-10-01,473,142,2,7,30.02,0.42
+AKN,King Salmon Airport,King Salmon,AK,2025-11-01,2026-10-01,472,49,10,1,10.38,2.12
+TOL,Eugene F Kranz Toledo Express,Toledo,OH,2025-11-01,2026-10-01,446,102,1,2,22.87,0.22
+DLG,Dillingham Airport,Dillingham,AK,2025-11-01,2026-10-01,430,48,21,1,11.16,4.88
+BRW,Wiley Post/Will Rogers Memorial,Barrow,AK,2025-11-01,2026-10-01,411,90,11,5,21.90,2.68
+PSM,Portsmouth International at Pease,Portsmouth,NH,2025-11-01,2026-10-01,409,79,2,3,19.32,0.49
+BIH,Bishop Airport,Bishop,CA,2025-12-01,2026-10-01,402,117,10,2,29.10,2.49
+PBG,Plattsburgh International,Plattsburgh,NY,2025-11-01,2026-10-01,397,133,3,1,33.50,0.76
+IAG,Niagara Falls International,Niagara Falls,NY,2025-11-01,2026-10-01,377,71,4,4,18.83,1.06
+WYS,Yellowstone,West Yellowstone,MT,2026-05-01,2026-10-01,368,50,2,7,13.59,0.54
+FMN,Four Corners Regional,Farmington,NM,2025-11-01,2026-10-01,365,77,0,2,21.10,0.00
+PQI,Presque Isle International,Presque Isle/Houlton,ME,2025-11-01,2026-10-01,365,135,11,0,36.99,3.01
+SPN,Francisco C. Ada Saipan International,Saipan,TT,2025-11-01,2026-10-01,365,37,13,1,10.14,3.56
+HYA,Cape Cod Gateway,Hyannis,MA,2026-06-01,2026-09-01,362,66,19,1,18.23,5.25
+BGM,Greater Binghamton/Edwin A. Link Field,Binghamton,NY,2025-11-01,2026-10-01,282,59,5,2,20.92,1.77
+HGR,Hagerstown Regional-Richard A. Henson Field,Hagerstown,MD,2025-11-01,2026-10-01,282,81,0,2,28.72,0.00
+LNS,Lancaster Airport,Lancaster,PA,2026-06-01,2026-10-01,259,93,9,3,35.91,3.47
+LBE,Arnold Palmer Regional,Latrobe,PA,2025-11-01,2026-05-01,163,51,11,0,31.29,6.75
+STC,St. Cloud Regional,St. Cloud,MN,2025-11-01,2026-10-01,160,24,0,0,15.00,0.00
+ADK,Adak,Adak Island,AK,2025-11-01,2026-10-01,105,11,1,0,10.48,0.95
+HEZ,Hardy-Anders Field Natchez-Adams County,Natchez,MS,2026-07-01,2026-10-01,105,15,1,0,14.29,0.95
+MWA,Veterans Airport of Southern Illinois,Marion/Herrin,IL,2026-09-01,2026-10-01,92,22,1,0,23.91,1.09
+GST,Gustavus Airport,Gustavus,AK,2026-06-01,2026-08-01,86,14,3,0,16.28,3.49
+CNY,Canyonlands Regional,Moab,UT,2026-10-01,2026-10-01,76,7,0,2,9.21,0.00
+PPG,Pago Pago International,Pago Pago,TT,2025-11-01,2026-04-01,74,16,1,0,21.62,1.35
+OWB,Owensboro Daviess County Regional,Owensboro,KY,2026-10-01,2026-10-01,37,3,0,0,8.11,0.00

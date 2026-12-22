@@ -1,0 +1,786 @@
+{
+  "name": "us-airline-delays",
+  "title": "US Flight Delays by Airline and Airport",
+  "description": "Half of the flights into San Francisco landed late in June 2026, the worst month at any busy US airport since records began in 2003. Late, cancelled and diverted flights for every US airport and airline that reports, by month, with the causes of delay.",
+  "keywords": [
+    "flight delays by airline",
+    "flight delays by airport",
+    "airline on-time performance",
+    "flight cancellations by airline",
+    "most delayed airports",
+    "worst airlines for delays",
+    "us flight delay statistics"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US federal government work, public domain in the US",
+      "path": "https://www.usa.gov/government-copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Bureau of Transportation Statistics: Airline On-Time Statistics and Delay Causes",
+      "path": "https://www.transtats.bts.gov/OT_Delay/OT_DelayCause1.asp"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 100,
+    "gate": {
+      "resources": {
+        "national-monthly": {
+          "key": "month",
+          "dateField": "month",
+          "maxKeyLoss": 0
+        },
+        "airline-monthly": {
+          "key": [
+            "month",
+            "airline_code"
+          ],
+          "dateField": "month",
+          "maxKeyLoss": 0
+        },
+        "airport-monthly": {
+          "key": [
+            "month",
+            "airport_code"
+          ],
+          "dateField": "month"
+        },
+        "airport-names": {
+          "key": "airport_code"
+        },
+        "airline-latest-year": {
+          "key": "airline_code",
+          "minRows": 8,
+          "maxKeyLoss": 0.3,
+          "minRatio": 0.6
+        },
+        "airport-latest-year": {
+          "key": "airport_code",
+          "minRows": 300
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "national-monthly",
+      "path": "data/national-monthly.csv",
+      "title": "All reporting airlines together, by month since June 2003",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "month"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "Month, given as its first day (2026-10-01 is October 2026)."
+          },
+          {
+            "name": "airlines",
+            "type": "integer",
+            "description": "Number of airlines reporting that month."
+          },
+          {
+            "name": "flights",
+            "type": "integer",
+            "description": "Domestic flights scheduled to arrive, including those later cancelled or diverted."
+          },
+          {
+            "name": "late",
+            "type": "integer",
+            "description": "Flights that arrived 15 minutes or more after their scheduled time."
+          },
+          {
+            "name": "cancelled",
+            "type": "integer",
+            "description": "Flights cancelled."
+          },
+          {
+            "name": "diverted",
+            "type": "integer",
+            "description": "Flights diverted to another airport."
+          },
+          {
+            "name": "late_percent",
+            "type": "number",
+            "description": "Late flights as a percentage of scheduled flights. Calculated by DataHub."
+          },
+          {
+            "name": "cancelled_percent",
+            "type": "number",
+            "description": "Cancelled flights as a percentage of scheduled flights. Calculated by DataHub."
+          },
+          {
+            "name": "late_airline",
+            "type": "number",
+            "description": "Late flights put down to the airline itself, such as crew, maintenance or baggage. Part-counts occur because a flight with several causes is split between them."
+          },
+          {
+            "name": "late_previous_flight",
+            "type": "number",
+            "description": "Late flights put down to the same aircraft arriving late from its previous flight."
+          },
+          {
+            "name": "late_air_traffic",
+            "type": "number",
+            "description": "Late flights put down to the national aviation system: air traffic control, heavy traffic, airport operations and non-extreme weather."
+          },
+          {
+            "name": "late_extreme_weather",
+            "type": "number",
+            "description": "Late flights put down to extreme weather."
+          },
+          {
+            "name": "late_security",
+            "type": "number",
+            "description": "Late flights put down to security, such as an evacuated terminal or a screening breakdown."
+          },
+          {
+            "name": "delay_minutes",
+            "type": "integer",
+            "description": "Total minutes of delay on the late flights."
+          },
+          {
+            "name": "late_percent_12_months",
+            "type": "number",
+            "description": "Late flights as a percentage of scheduled flights over the 12 months ending with this one. Blank until May 2004. Calculated by DataHub."
+          },
+          {
+            "name": "cancelled_percent_12_months",
+            "type": "number",
+            "description": "Cancelled flights as a percentage of scheduled flights over the 12 months ending with this one. Blank until May 2004. Calculated by DataHub."
+          }
+        ]
+      }
+    },
+    {
+      "name": "airline-monthly",
+      "path": "data/airline-monthly.csv",
+      "title": "Each airline by month since June 2003",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "month",
+          "airline_code"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "Month, given as its first day (2026-10-01 is October 2026)."
+          },
+          {
+            "name": "airline_code",
+            "type": "string",
+            "description": "Airline code used by the US Department of Transportation. A few codes have passed from one company to another: OH was Comair until 2010 and PSA Airlines from 2018."
+          },
+          {
+            "name": "airline",
+            "type": "string",
+            "description": "Airline name as reported at the time, without the word Network that the source adds to some names from 2018."
+          },
+          {
+            "name": "flights",
+            "type": "integer",
+            "description": "Domestic flights scheduled to arrive, including those later cancelled or diverted."
+          },
+          {
+            "name": "late",
+            "type": "integer",
+            "description": "Flights that arrived 15 minutes or more after their scheduled time."
+          },
+          {
+            "name": "cancelled",
+            "type": "integer",
+            "description": "Flights cancelled."
+          },
+          {
+            "name": "diverted",
+            "type": "integer",
+            "description": "Flights diverted to another airport."
+          },
+          {
+            "name": "late_percent",
+            "type": "number",
+            "description": "Late flights as a percentage of scheduled flights. Calculated by DataHub."
+          },
+          {
+            "name": "cancelled_percent",
+            "type": "number",
+            "description": "Cancelled flights as a percentage of scheduled flights. Calculated by DataHub."
+          },
+          {
+            "name": "late_airline",
+            "type": "number",
+            "description": "Late flights put down to the airline itself, such as crew, maintenance or baggage. Part-counts occur because a flight with several causes is split between them."
+          },
+          {
+            "name": "late_previous_flight",
+            "type": "number",
+            "description": "Late flights put down to the same aircraft arriving late from its previous flight."
+          },
+          {
+            "name": "late_air_traffic",
+            "type": "number",
+            "description": "Late flights put down to the national aviation system: air traffic control, heavy traffic, airport operations and non-extreme weather."
+          },
+          {
+            "name": "late_extreme_weather",
+            "type": "number",
+            "description": "Late flights put down to extreme weather."
+          },
+          {
+            "name": "late_security",
+            "type": "number",
+            "description": "Late flights put down to security, such as an evacuated terminal or a screening breakdown."
+          },
+          {
+            "name": "delay_minutes",
+            "type": "integer",
+            "description": "Total minutes of delay on the late flights."
+          }
+        ]
+      }
+    },
+    {
+      "name": "airport-monthly",
+      "path": "data/airport-monthly.csv",
+      "title": "Each arrival airport by month since June 2003",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "month",
+          "airport_code"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "Month, given as its first day (2026-10-01 is October 2026)."
+          },
+          {
+            "name": "airport_code",
+            "type": "string",
+            "description": "Three-letter airport code."
+          },
+          {
+            "name": "flights",
+            "type": "integer",
+            "description": "Domestic flights scheduled to arrive, including those later cancelled or diverted."
+          },
+          {
+            "name": "late",
+            "type": "integer",
+            "description": "Flights that arrived 15 minutes or more after their scheduled time."
+          },
+          {
+            "name": "cancelled",
+            "type": "integer",
+            "description": "Flights cancelled."
+          },
+          {
+            "name": "diverted",
+            "type": "integer",
+            "description": "Flights diverted to another airport."
+          },
+          {
+            "name": "late_percent",
+            "type": "number",
+            "description": "Late flights as a percentage of scheduled flights. Calculated by DataHub."
+          },
+          {
+            "name": "cancelled_percent",
+            "type": "number",
+            "description": "Cancelled flights as a percentage of scheduled flights. Calculated by DataHub."
+          },
+          {
+            "name": "late_airline",
+            "type": "number",
+            "description": "Late flights put down to the airline itself, such as crew, maintenance or baggage. Part-counts occur because a flight with several causes is split between them."
+          },
+          {
+            "name": "late_previous_flight",
+            "type": "number",
+            "description": "Late flights put down to the same aircraft arriving late from its previous flight."
+          },
+          {
+            "name": "late_air_traffic",
+            "type": "number",
+            "description": "Late flights put down to the national aviation system: air traffic control, heavy traffic, airport operations and non-extreme weather."
+          },
+          {
+            "name": "late_extreme_weather",
+            "type": "number",
+            "description": "Late flights put down to extreme weather."
+          },
+          {
+            "name": "late_security",
+            "type": "number",
+            "description": "Late flights put down to security, such as an evacuated terminal or a screening breakdown."
+          },
+          {
+            "name": "delay_minutes",
+            "type": "integer",
+            "description": "Total minutes of delay on the late flights."
+          }
+        ]
+      }
+    },
+    {
+      "name": "airline-latest-year",
+      "path": "data/airline-latest-year.csv",
+      "title": "Airlines over the latest 12 months",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "airline_code"
+        ],
+        "fields": [
+          {
+            "name": "airline_code",
+            "type": "string",
+            "description": "Airline code used by the US Department of Transportation. A few codes have passed from one company to another: OH was Comair until 2010 and PSA Airlines from 2018."
+          },
+          {
+            "name": "airline",
+            "type": "string",
+            "description": "Airline name as reported at the time, without the word Network that the source adds to some names from 2018."
+          },
+          {
+            "name": "first_month",
+            "type": "date",
+            "description": "First month with flights in the latest 12 months, given as its first day."
+          },
+          {
+            "name": "last_month",
+            "type": "date",
+            "description": "Last month with flights in the latest 12 months, given as its first day."
+          },
+          {
+            "name": "flights",
+            "type": "integer",
+            "description": "Domestic flights scheduled to arrive, including those later cancelled or diverted."
+          },
+          {
+            "name": "late",
+            "type": "integer",
+            "description": "Flights that arrived 15 minutes or more after their scheduled time."
+          },
+          {
+            "name": "cancelled",
+            "type": "integer",
+            "description": "Flights cancelled."
+          },
+          {
+            "name": "diverted",
+            "type": "integer",
+            "description": "Flights diverted to another airport."
+          },
+          {
+            "name": "late_percent",
+            "type": "number",
+            "description": "Late flights as a percentage of scheduled flights. Calculated by DataHub."
+          },
+          {
+            "name": "cancelled_percent",
+            "type": "number",
+            "description": "Cancelled flights as a percentage of scheduled flights. Calculated by DataHub."
+          }
+        ]
+      }
+    },
+    {
+      "name": "airport-latest-year",
+      "path": "data/airport-latest-year.csv",
+      "title": "Airports over the latest 12 months",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "airport_code"
+        ],
+        "fields": [
+          {
+            "name": "airport_code",
+            "type": "string",
+            "description": "Three-letter airport code."
+          },
+          {
+            "name": "airport",
+            "type": "string",
+            "description": "Airport name, the latest one in the source."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City or cities the airport serves."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Two-letter code of the state or territory."
+          },
+          {
+            "name": "first_month",
+            "type": "date",
+            "description": "First month with flights in the latest 12 months, given as its first day."
+          },
+          {
+            "name": "last_month",
+            "type": "date",
+            "description": "Last month with flights in the latest 12 months, given as its first day."
+          },
+          {
+            "name": "flights",
+            "type": "integer",
+            "description": "Domestic flights scheduled to arrive, including those later cancelled or diverted."
+          },
+          {
+            "name": "late",
+            "type": "integer",
+            "description": "Flights that arrived 15 minutes or more after their scheduled time."
+          },
+          {
+            "name": "cancelled",
+            "type": "integer",
+            "description": "Flights cancelled."
+          },
+          {
+            "name": "diverted",
+            "type": "integer",
+            "description": "Flights diverted to another airport."
+          },
+          {
+            "name": "late_percent",
+            "type": "number",
+            "description": "Late flights as a percentage of scheduled flights. Calculated by DataHub."
+          },
+          {
+            "name": "cancelled_percent",
+            "type": "number",
+            "description": "Cancelled flights as a percentage of scheduled flights. Calculated by DataHub."
+          }
+        ]
+      }
+    },
+    {
+      "name": "airport-names",
+      "path": "data/airport-names.csv",
+      "title": "Airport codes, names, cities and states",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "airport_code"
+        ],
+        "fields": [
+          {
+            "name": "airport_code",
+            "type": "string",
+            "description": "Three-letter airport code."
+          },
+          {
+            "name": "airport",
+            "type": "string",
+            "description": "Airport name, the latest one in the source."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City or cities the airport serves."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Two-letter code of the state or territory."
+          },
+          {
+            "name": "first_month",
+            "type": "date",
+            "description": "First month with flights in the data, given as its first day."
+          },
+          {
+            "name": "last_month",
+            "type": "date",
+            "description": "Last month with flights in the data, given as its first day."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "late-flights",
+      "title": "US flights are running later than at any time since 2008: more than 22% arrived late in the year to October 2026",
+      "description": "Share of US domestic flights arriving at least 15 minutes late, over the 12 months to each date. More airlines have had to report since January 2018, but six big airlines that report throughout show the same pattern.",
+      "resources": [
+        "national-monthly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "toDate(datum.month)",
+            "as": "d"
+          },
+          {
+            "calculate": "toNumber(datum.late_percent_12_months)",
+            "as": "v"
+          },
+          {
+            "filter": "isValid(datum.v) && datum.v > 0"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "d",
+            "type": "temporal",
+            "axis": {
+              "title": null,
+              "format": "%Y",
+              "tickCount": 8,
+              "grid": false
+            }
+          },
+          "y": {
+            "field": "v",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                0,
+                28
+              ]
+            },
+            "axis": {
+              "title": "Flights arriving late, past 12 months (%)",
+              "tickCount": 6
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 1.8
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "title": "12 months to",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Arrived late (%)",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "utcyear(datum.d) == 2007 && utcmonth(datum.d) == 7"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -12,
+              "text": "Year to August 2007: 24.7%",
+              "color": "#374151",
+              "fontSize": 12
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "utcyear(datum.d) == 2021 && utcmonth(datum.d) == 1"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": 16,
+              "text": "Pandemic low: 8.3%",
+              "color": "#374151",
+              "fontSize": 12
+            }
+          },
+          {
+            "transform": [
+              {
+                "window": [
+                  {
+                    "op": "row_number",
+                    "as": "n"
+                  }
+                ],
+                "sort": [
+                  {
+                    "field": "d",
+                    "order": "descending"
+                  }
+                ]
+              },
+              {
+                "filter": "datum.n == 1"
+              },
+              {
+                "calculate": "'Year to ' + utcFormat(datum.d, '%B %Y') + ': ' + format(datum.v, '.1f') + '%'",
+                "as": "t"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -14,
+              "align": "right",
+              "color": "#374151",
+              "fontSize": 12
+            },
+            "encoding": {
+              "text": {
+                "field": "t"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "airports",
+      "title": "One in three flights into San Francisco landed late in the year to October 2026, the worst of the 24 biggest airports",
+      "description": "Share of domestic flights arriving at least 15 minutes late at US airports with 100,000 or more scheduled arrivals in the year. San Francisco had a runway closed for repaving from the end of March to early October, and the FAA stopped side-by-side landings there.",
+      "resources": [
+        "airport-latest-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 520,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.flights)",
+            "as": "n"
+          },
+          {
+            "calculate": "toNumber(datum.late_percent)",
+            "as": "v"
+          },
+          {
+            "filter": "datum.n >= 100000"
+          },
+          {
+            "calculate": "datum.city + ' (' + datum.airport_code + ')'",
+            "as": "place"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "place",
+            "type": "nominal",
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null,
+              "labelLimit": 190,
+              "ticks": false,
+              "domain": false
+            }
+          },
+          "x": {
+            "field": "v",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                0,
+                38
+              ]
+            },
+            "axis": {
+              "title": "Flights arriving late (%)",
+              "tickCount": 5
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": 14
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.airport_code == 'SFO'",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              },
+              "tooltip": [
+                {
+                  "field": "airport",
+                  "title": "Airport"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Arrived late (%)",
+                  "format": ".1f"
+                },
+                {
+                  "field": "n",
+                  "type": "quantitative",
+                  "title": "Scheduled arrivals",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "color": "#374151",
+              "fontSize": 12
+            },
+            "encoding": {
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ".0f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
