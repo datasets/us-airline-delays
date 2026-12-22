@@ -15,7 +15,7 @@
     {
       "name": "US-PD",
       "title": "US federal government work, public domain in the US",
-      "path": "https://www.usa.gov/government-copyright"
+      "path": "https://www.law.cornell.edu/uscode/text/17/105"
     }
   ],
   "sources": [
@@ -530,8 +530,8 @@
   "views": [
     {
       "name": "late-flights",
-      "title": "US flights are running later than at any time since 2008: more than 22% arrived late in the year to October 2026",
-      "description": "Share of US domestic flights arriving at least 15 minutes late, over the 12 months to each date. More airlines have had to report since January 2018, but six big airlines that report throughout show the same pattern.",
+      "title": "More than one US flight in five now arrives late, a level last seen in 2008",
+      "description": "Share of US domestic flights arriving at least 15 minutes late, over the 12 months to each date. More airlines have had to report since January 2018, but six big airlines that report throughout, taken together, show the same pattern.",
       "resources": [
         "national-monthly"
       ],
@@ -673,7 +673,7 @@
     {
       "name": "airports",
       "title": "One in three flights into San Francisco landed late in the year to October 2026, the worst of the 24 biggest airports",
-      "description": "Share of domestic flights arriving at least 15 minutes late at US airports with 100,000 or more scheduled arrivals in the year. San Francisco had a runway closed for repaving from the end of March to early October, and the FAA stopped side-by-side landings there.",
+      "description": "Share of domestic flights arriving at least 15 minutes late at US airports with 100,000 or more scheduled arrivals in the year. San Francisco had a runway closed for repaving from 30 March to 29 September 2026, and the FAA stopped side-by-side landings there.",
       "resources": [
         "airport-latest-year"
       ],

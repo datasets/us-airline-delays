@@ -8,6 +8,6 @@ Retrieved 22 December 2026. The zip is 17 MB, so it is not committed; it stays o
 
 The two codes in the URL are the first and last month: year x 12 + month, with digits written as letters D=0 to M=9 (FHDHF = 24042 = June 2003, FHGFF = 24322 = October 2026). The build asks for the current month as the end; the server then returns everything available. The zip is generated on request, so its sha256 changes with each download.
 
-Licence: the download page states no terms. The Bureau of Transportation Statistics is a US federal agency; its works are not subject to copyright in the US (17 U.S.C. 105, https://www.usa.gov/government-copyright).
+Licence: the download page states no terms. The Bureau of Transportation Statistics is a US federal agency; its works are not subject to copyright in the US (17 U.S.C. 105, https://www.law.cornell.edu/uscode/text/17/105).
 
 Who reports, from https://www.transtats.bts.gov/DatabaseInfo.asp?QO_VQ=EFD&Yv0x=D: "certified U.S. air carriers that account for at least half of one percent of domestic scheduled passenger revenues. In 2018 the percent changed from one percent to half of one percent." The download page adds: "The numbers are for the marketing, reporting operating, and codeshare carriers from January 2018."
