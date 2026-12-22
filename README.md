@@ -1,4 +1,4 @@
-More than one US flight in five now lands late. In the year to October 2026, 22% of domestic flights arrived at least 15 minutes behind schedule, a level last seen in 2008. This dataset counts late, cancelled and diverted flights, and the causes of delay, for each airline and airport every month since June 2003.
+More than one US flight in five now lands late. In the year to October 2026, 22.5% of domestic flights arrived at least 15 minutes behind schedule, a level last seen in 2008. This dataset counts late, cancelled and diverted flights, and the causes of delay, for each airline and airport every month since June 2003.
 
 ## What stands out
 

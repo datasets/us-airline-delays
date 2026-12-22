@@ -530,7 +530,7 @@
   "views": [
     {
       "name": "late-flights",
-      "title": "More than one US flight in five now arrives late, a level last seen in 2008",
+      "title": "22.5% of US flights arrived late in the year to October 2026, a level last seen in 2008",
       "description": "Share of US domestic flights arriving at least 15 minutes late, over the 12 months to each date. More airlines have had to report since January 2018, but six big airlines that report throughout, taken together, show the same pattern.",
       "resources": [
         "national-monthly"
