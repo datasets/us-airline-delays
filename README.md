@@ -4,7 +4,7 @@ More than one US flight in five now lands late. In the year to October 2026, 22.
 
 - **Half of the flights into San Francisco landed late in June 2026**, the worst month at any US airport with 2,000 or more arrivals since the records began. One of its runways was [closed for repaving from 30 March to 29 September](https://abc7news.com/post/215-million-sfo-project-completed-runway-reopens-ahead-schedule-does-mean-fewer-delays/19889644/), and the FAA [stopped side-by-side landings](https://wtop.com/national/2026/03/faa-reduces-sfo-arrivals-setting-up-delays-amid-runway-work-and-safety-concerns/).
 - **Salt Lake City is the most punctual of the airports with 100,000 or more arrivals a year.** 16% of its flights were late in the year to October 2026, against 34% at San Francisco and 30% at San Diego.
-- **Delta was the most punctual big airline on the flights it runs itself, and JetBlue the least**, among those flying all year: 19% of Delta's flights were late and 27% of JetBlue's. American and Southwest were both at 25%.
+- **Of the airlines that sell their own tickets, Delta was the most punctual and JetBlue the least**, among those flying all year and counting only the flights each runs itself: 19% of Delta's flights were late and 27% of JetBlue's. American and Southwest were both at 25%. Some regional airlines that fly for them did better than Delta: Mesa had 15% late.
 - **The most common cause is the flight before.** 38% of late flights were late because the plane arrived late from its last trip. The airline itself accounted for 31%, air traffic control, congestion and ordinary bad weather for 27%, and extreme weather for 4%.
 
 ## Data
